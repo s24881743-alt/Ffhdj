@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Free Fire Character Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Free Fire Character Guide</h1>
+  <p>Best Character Combos & CS Rank Strategies</p>
+</header>
+
+<nav>
+  <button onclick="showSection('home')">Home</button>
+  <button onclick="showSection('combos')">Character Combos</button>
+  <button onclick="showSection('csrank')">CS Rank Spots</button>
+</nav>
+
+<main>
+
+<section id="home" class="active">
+  <h2>Welcome</h2>
+  <p>
+    This website helps Free Fire players improve gameplay using
+    the best character combinations and smart CS Rank strategies.
+  </p>
+  <p>
+    All guides are simple, practical, and tested in real matches.
+  </p>
+</section>
+
+<section id="combos">
+  <h2>Best Character Combinations</h2>
+
+  <div class="combo-card">
+    <h3>🔥 Rush Gameplay Combo</h3>
+
+    <div class="character">
+      <img src="images/tatsuya.png" alt="Tatsuya">
+      <div>
+        <b>Tatsuya</b><br>
+        <span>Rebel Rush – Quick dash movement</span>
+      </div>
+    </div>
+
+    <div class="character">
+      <img src="images/jota.png" alt="Jota">
+      <div>
+        <b>Jota</b><br>
+        <span>Sustained Raids – HP recovery on knock</span>
+      </div>
+    </div>
+
+    <div class="character">
+      <img src="images/kelly.png" alt="Kelly">
+      <div>
+        <b>Kelly</b><br>
+        <span>Dash – Increased movement speed</span>
+      </div>
+    </div>
+
+    <div class="character">
+      <img src="images/hayato.png" alt="Hayato">
+      <div>
+        <b>Hayato</b><br>
+        <span>Bushido – Armor penetration at low HP</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="combo-card">
+    <h3>🎯 CS Rank Balanced Combo</h3>
+
+    <div class="character">
+      <img src="images/skyler.png" alt="Skyler">
+      <div>
+        <b>Skyler</b><br>
+        <span>Riptide Rhythm – Gloo wall damage</span>
+      </div>
+    </div>
+
+    <div class="character">
+      <img src="images/moco.png" alt="Moco">
+      <div>
+        <b>Moco</b><br>
+        <span>Hacker’s Eye – Enemy marking</span>
+      </div>
+    </div>
+
+    <div class="character">
+      <img src="images/dasha.png" alt="Dasha">
+      <div>
+        <b>Dasha</b><br>
+        <span>Partying On – Reduced recoil</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section id="csrank">
+  <h2>CS Rank Spots</h2>
+
+  <div class="spot-card">
+    <h3>📍 Factory Area</h3>
+    <p>High loot and close-range fights. Best for rush teams.</p>
+  </div>
+
+  <div class="spot-card">
+    <h3>📍 Clock Tower Houses</h3>
+    <p>Safer zone with balanced loot. Good for defensive play.</p>
+  </div>
+
+  <div class="spot-card">
+    <h3>📍 Bimasakti Strip</h3>
+    <p>Medium-risk area with open engagements.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Free Fire Character Guide
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+  body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: #e5e7eb;
+}
+
+header {
+  background: #020617;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background: #020617;
+  padding-bottom: 15px;
+}
+
+nav button {
+  background: #1e293b;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #38bdf8;
+  color: black;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  display: none;
+}
+
+section.active {
+  display: block;
+}
+
+.combo-card, .spot-card {
+  background: #020617;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.character {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.character img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #94a3b8;
+}
+function showSection(id) {
+  document.querySelectorAll("section").forEach(sec => {
+    sec.classList.remove("active");
+  });
+  document.getElementById(id).classList.add("active");
+  }
